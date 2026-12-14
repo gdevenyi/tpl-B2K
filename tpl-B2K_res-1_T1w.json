@@ -1,0 +1,10 @@
+{
+  "Description": "B2K T1-weighted MPRAGE baboon brain template averaged from 9 normal adult olive baboons (Papio anubis).",
+  "SourceFile": "b2k.hdr/.img",
+  "SkullStripped": false,
+  "SourceArchive": "b2k_spm_images.zip",
+  "SourceURL": "https://zenodo.org/records/1228293/files/b2k_spm_images.zip?download=1",
+  "SourceArchiveSHA256": "b7f5722b47a978d785e4a8cebcfab35bd687a9b1a62744f0e65a2dde47f5a637",
+  "CoordinateSystem": "RAS+ centered at the anterior commissure (AC at 0-based voxel [63, 85, 28], origin [-63.0, -85.0, -28.0] mm), aligned to Davis & Huffman (1968).",
+  "Orientation": "RAS+ preserved verbatim from SPM99 neurologic-orientation (R-on-R) Analyze 7.5 source volume (verified against b2k_spm_readme.txt and big-endian SPM originator (64, 86, 29))."
+}

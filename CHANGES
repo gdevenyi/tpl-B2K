@@ -1,0 +1,7 @@
+1.0.0 2026-12-14
+  - Initial TemplateFlow 2.0.0 curation of the B2K baboon MRI/PET template from
+    Zenodo record 1228293 (b2k_spm_images.zip, CC-BY-4.0).
+  - Converted SPM Analyze 7.5 neurologic-orientation volumes to RAS+ NIfTI-1 (.nii.gz)
+    centered at the anterior commissure (origin [-63, -85, -28] mm) with verified
+    big-endian SPM originator (64, 86, 29) and unscaled int16 / uint8 dtypes.
+  - Added BIDS 1.11 / TemplateFlow 2.0.0 metadata, sidecars, LICENSE, and README.md.

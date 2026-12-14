@@ -1,0 +1,40 @@
+{
+  "Identifier": "B2K",
+  "Name": "B2K Template Images for Neuroimaging in Baboon",
+  "Description": "Stereotaxic T1-weighted MRI and [15O]water PET blood-flow brain template for the adult olive baboon (Papio anubis) aligned to the Davis and Huffman (1968) atlas.",
+  "Authors": [
+    "Black KJ",
+    "Snyder AZ",
+    "Koller JM",
+    "Gado MH",
+    "Perlmutter JS"
+  ],
+  "License": "CC-BY-4.0",
+  "Species": "Papio anubis",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1006/nimg.2001.0752",
+    "https://doi.org/10.5281/zenodo.1228293"
+  ],
+  "HowToAcknowledge": "Please cite Black et al. (2001), NeuroImage 14(3):736-743 (https://doi.org/10.1006/nimg.2001.0752) and Zenodo record 1228293 (https://doi.org/10.5281/zenodo.1228293).",
+  "BIDSVersion": "1.11.0",
+  "TemplateFlowVersion": "2.0.0",
+  "res": {
+    "1": {
+      "zooms": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "shape": [
+        128,
+        128,
+        64
+      ],
+      "origin": [
+        -63.0,
+        -85.0,
+        -28.0
+      ]
+    }
+  }
+}
